@@ -1,25 +1,4 @@
 
-10 - 11.15 / 11.30  - Session 1         - introduce new concepts
-
-11.45 - 1.00        - Session 2         - continued discussions / demos on the topic of the day 
-
-2.00 to 04.00       - session 3         - assignments / demos / self-study / practice / read 
-
-4.00 to 06.00       - session 4         - q&a, project work
-
-
-
-VM - 
-Environment Setup 
----------------------
-    - java 12
-    - spring tool suite
-    - node 
-    - VS Code 
-    - mysql community edition + mysql workbench (root)
-    - docker 
-
-
 Language                        Library                             Framework 
 
 Java                            standard libraries                  Spring Framework
@@ -2798,40 +2777,6 @@ Types of applications
 
     employee-service 
         - port : 9091 
-
-    
-
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/suhvishalp/parent-demo-repo.git
-git push -u origin main
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
